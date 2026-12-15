@@ -1,17 +1,17 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-13",
+ "geradoEm": "2026-12-15",
  "capitais": {
   "Rio Branco/AC": {
    "aluguelM2": {
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 72.74,
+    "valor": 72.67,
     "dormitorios": "1 dormitório",
-    "referencia": "2026-10",
+    "referencia": "2026-11",
     "mediaNacional": true,
     "nota": "Cidade fora da pesquisa FipeZAP: usa a média das cidades pesquisadas"
    },
@@ -28,7 +28,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Maceió/AL": {
@@ -36,11 +36,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 57.56,
+    "valor": 58.07,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.85141,
@@ -55,7 +55,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    },
    "cestaBasica": {
     "valor": 661.69,
@@ -73,11 +73,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 72.74,
+    "valor": 72.67,
     "dormitorios": "1 dormitório",
-    "referencia": "2026-10",
+    "referencia": "2026-11",
     "mediaNacional": true,
     "nota": "Cidade fora da pesquisa FipeZAP: usa a média das cidades pesquisadas"
    },
@@ -94,7 +94,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Manaus/AM": {
@@ -102,11 +102,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 53.41,
+    "valor": 53.6,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.87571,
@@ -121,7 +121,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Salvador/BA": {
@@ -129,11 +129,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 55.47,
+    "valor": 55.05,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.87773,
@@ -148,7 +148,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    },
    "cestaBasica": {
     "valor": 677.77,
@@ -166,11 +166,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 42.85,
+    "valor": 42.68,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.70175,
@@ -185,7 +185,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Brasília/DF": {
@@ -193,11 +193,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 53.91,
+    "valor": 54.24,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.83429,
@@ -212,7 +212,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Vitória/ES": {
@@ -220,11 +220,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 56.7,
+    "valor": 55.39,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.84371,
@@ -239,7 +239,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Goiânia/GO": {
@@ -247,11 +247,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
     "valor": 44.26,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.95439,
@@ -266,7 +266,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "São Luís/MA": {
@@ -274,11 +274,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 58.62,
+    "valor": 59.39,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.88884,
@@ -293,7 +293,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Cuiabá/MT": {
@@ -301,11 +301,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 48.71,
+    "valor": 48.3,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.89942,
@@ -320,7 +320,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    },
    "cestaBasica": {
     "valor": 924.82,
@@ -338,11 +338,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 33.15,
+    "valor": 31.98,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.9866,
@@ -357,7 +357,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Belo Horizonte/MG": {
@@ -365,11 +365,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 75.35,
+    "valor": 75.54,
     "dormitorios": "1 dormitório",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.90329,
@@ -384,7 +384,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Belém/PA": {
@@ -392,11 +392,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 62.24,
+    "valor": 62.19,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 1.04322,
@@ -411,7 +411,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "João Pessoa/PB": {
@@ -419,11 +419,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 52.62,
+    "valor": 53.35,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.7097,
@@ -438,7 +438,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Curitiba/PR": {
@@ -446,11 +446,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 50.01,
+    "valor": 50.44,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.76802,
@@ -465,7 +465,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Recife/PE": {
@@ -473,11 +473,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 64.94,
+    "valor": 65.62,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.79886,
@@ -492,7 +492,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Teresina/PI": {
@@ -500,11 +500,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 32.27,
+    "valor": 32.42,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 1.00533,
@@ -519,7 +519,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Rio de Janeiro/RJ": {
@@ -527,11 +527,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 79.11,
+    "valor": 78.17,
     "dormitorios": "1 dormitório",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.88056,
@@ -546,7 +546,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    },
    "cestaBasica": {
     "valor": 939.39,
@@ -564,11 +564,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 45.57,
+    "valor": 45.49,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.7758,
@@ -583,7 +583,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    },
    "cestaBasica": {
     "valor": 678.05,
@@ -601,11 +601,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 47.11,
+    "valor": 47.41,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 1.00431,
@@ -620,7 +620,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Porto Velho/RO": {
@@ -628,11 +628,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 72.74,
+    "valor": 72.67,
     "dormitorios": "1 dormitório",
-    "referencia": "2026-10",
+    "referencia": "2026-11",
     "mediaNacional": true,
     "nota": "Cidade fora da pesquisa FipeZAP: usa a média das cidades pesquisadas"
    },
@@ -649,7 +649,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Boa Vista/RR": {
@@ -657,11 +657,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 72.74,
+    "valor": 72.67,
     "dormitorios": "1 dormitório",
-    "referencia": "2026-10",
+    "referencia": "2026-11",
     "mediaNacional": true,
     "nota": "Cidade fora da pesquisa FipeZAP: usa a média das cidades pesquisadas"
    },
@@ -678,7 +678,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   },
   "Florianópolis/SC": {
@@ -686,11 +686,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 62.19,
+    "valor": 62.15,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.75975,
@@ -705,7 +705,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    },
    "cestaBasica": {
     "valor": 927.82,
@@ -723,11 +723,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 86.14,
+    "valor": 86.42,
     "dormitorios": "1 dormitório",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.78938,
@@ -742,7 +742,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    },
    "cestaBasica": {
     "valor": 951.37,
@@ -760,11 +760,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 36.4,
+    "valor": 36.56,
     "dormitorios": "todos os tamanhos",
-    "referencia": "2026-10"
+    "referencia": "2026-11"
    },
    "tarifaEnergia": {
     "valor": 0.75461,
@@ -779,7 +779,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    },
    "cestaBasica": {
     "valor": 618.61,
@@ -797,11 +797,11 @@
     "fonte": "Índice FipeZAP (FIPE e ZAP), preço médio anunciado de locação residencial",
     "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-serieshistoricas.xlsx",
     "tipo": "observado",
-    "coletadoEm": "2026-12-13",
+    "coletadoEm": "2026-12-15",
     "unidade": "R$/m²",
-    "valor": 72.74,
+    "valor": 72.67,
     "dormitorios": "1 dormitório",
-    "referencia": "2026-10",
+    "referencia": "2026-11",
     "mediaNacional": true,
     "nota": "Cidade fora da pesquisa FipeZAP: usa a média das cidades pesquisadas"
    },
@@ -818,7 +818,7 @@
     "fonte": "ANEEL, dados abertos: tarifas homologadas das distribuidoras (TUSD + TE, residencial B1 convencional)",
     "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
     "tipo": "oficial",
-    "coletadoEm": "2026-12-13"
+    "coletadoEm": "2026-12-15"
    }
   }
  },
